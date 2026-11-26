@@ -1,0 +1,63 @@
+# LaTeX build files
+*.aux
+*.log
+*.toc
+*.lof
+*.lot
+*.out
+*.fls
+*.fdb_latexmk
+*.synctex
+*.synctex.gz
+*.synctex(busy)
+*.dvi
+*.xdv
+*.fmt
+*.nav
+*.snm
+*.vrb
+*.loa
+*.lol
+*.loe
+
+# Bibliography tools
+*.bbl
+*.blg
+*.bcf
+*.run.xml
+*-blx.bib
+
+# Indexes and glossaries
+*.idx
+*.ind
+*.ilg
+*.glo
+*.gls
+*.glg
+*.glsdefs
+*.acn
+*.acr
+*.alg
+*.glg-*
+*.glo-*
+*.gls-*
+
+# Other generated LaTeX files
+*.synctex.gz(busy)
+*.spl
+*.thm
+*.tdo
+*.dpth
+*.md5
+*.listing
+*.pyg
+*.pygstyle
+*.pygtex
+_minted*/
+*.auxlock
+*.upa
+*.upb
+
+# Editor backups
+*.tex~
+*.bib~
