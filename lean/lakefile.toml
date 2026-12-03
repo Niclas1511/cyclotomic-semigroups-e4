@@ -1,6 +1,6 @@
 name = "CyclotomicE4"
 version = "0.1.0"
-defaultTargets = ["CyclotomicE4"]
+defaultTargets = ["CyclotomicE4", "CyclotomicE4.Verification", "CyclotomicE4.DependencyAudit"]
 
 [[require]]
 name = "mathlib"

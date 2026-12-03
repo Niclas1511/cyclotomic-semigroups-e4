@@ -1,0 +1,13 @@
+{
+  "challenge_module": "CyclotomicE4.Challenge",
+  "solution_module": "CyclotomicE4.ComparatorSolution",
+  "theorem_names": [
+    "CyclotomicE4.cyclotomic_embedding_dimension_four_is_complete_intersection"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ],
+  "enable_nanoda": false
+}

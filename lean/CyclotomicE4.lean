@@ -1,1 +1,4 @@
-import CyclotomicE4.Challenge
+import CyclotomicE4.AperyBound
+import CyclotomicE4.CompleteIntersection
+import CyclotomicE4.ComparatorSolution
+import CyclotomicE4.PaperFibers
